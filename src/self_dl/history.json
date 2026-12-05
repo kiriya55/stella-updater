@@ -1,0 +1,44 @@
+[
+  {
+    "res_version": "prev0.5.0_1274f73d451349ff34074783a2572797",
+    "catalog_name": "catalog_0.5.0.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "Windows"
+  },
+  {
+    "res_version": "v1.0.2_43cd1ae68faf9e6b5a19b4c04d11d8f4",
+    "catalog_name": "catalog_1.0.2.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "WebGL"
+  },
+  {
+    "res_version": "v1.12.0_72e0d31647d4296ee248767b7dc22365",
+    "catalog_name": "catalog_1.12.0.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "WebGL"
+  },
+  {
+    "res_version": "v1.18.0_1e72cdb2ffb2858ab134a9a425d2420d",
+    "catalog_name": "catalog_1.18.0.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "WebGL"
+  },
+  {
+    "res_version": "v2.1.0_ffae1966438e984432ef8ec1faf51020",
+    "catalog_name": "catalog_2.1.0.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "WebGL"
+  },
+  {
+    "res_version": "v2.4.0_f7990084fd62c441af66e3c62b68e2ec",
+    "catalog_name": "catalog_2.4.0.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "WebGL"
+  },
+  {
+    "res_version": "v1.22.0_2_2a649f235a0cca1d075f19e5e624346f",
+    "catalog_name": "catalog_1.22.0.bin",
+    "ab_hash_key": "4ee2a4fb96258c7a9f4b430d8b2715fe",
+    "platform": "WebGL"
+  }
+]
