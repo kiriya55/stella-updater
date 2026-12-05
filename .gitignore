@@ -1,0 +1,36 @@
+# Python and Chromium
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+ms-playwright/
+
+# Local settings, login data, and generated output
+private/
+private.zip
+.stella/
+downloads/
+.env
+.env.*
+cookies*.json
+cookies*.txt
+*.har
+*.part
+*.bundle
+*.bin
+
+# Local workspaces and notes
+research/
+.superpowers/
+.dsh/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
